@@ -4,7 +4,7 @@
 
 If you believe you have found a security vulnerability in Custom Detection Validator, please report it privately by email to [trymhaak2@icloud.com](mailto:trymhaak2@icloud.com). Please do not open a public GitHub issue for security reports.
 
-The disclosure policy that applies to reports is published at [trym.cloud/security/disclosure](https://trym.cloud/security/disclosure/).
+The disclosure policy that applies to reports is published at [trym.vidt.no/security/disclosure](https://trym.vidt.no/security/disclosure/).
 
 A useful report includes:
 
