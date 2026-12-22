@@ -74,7 +74,7 @@ If neither `-q` nor `-f` is given, the query is read from stdin.
 
 ## Maintainer
 
-Maintained by Trym Håkansson — [trym.cloud/security](https://trym.cloud/security/) · GitHub: [@trymhaak](https://github.com/trymhaak)
+Maintained by Trym Håkansson — [trym.vidt.no/security](https://trym.vidt.no/security/) · GitHub: [@trymhaak](https://github.com/trymhaak)
 
 To report a security vulnerability, see [SECURITY.md](SECURITY.md).
 
